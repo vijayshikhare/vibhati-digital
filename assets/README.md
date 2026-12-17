@@ -1,13 +1,17 @@
-# Assets
+# Brand assets
 
-Place approved VIBHATI DIGITAL brand assets in this folder.
+These assets are used to present VIBHATI DIGITAL consistently in the project
+showcase and on the business website.
 
-Suggested files:
+| File | Use |
+|---|---|
+| `project-banner.png` | 1280 × 640 README banner using the supplied logo and service categories shown in the website screenshots |
+| `favicon.png` | 512 × 512 icon cropped from the supplied logo mark |
 
-- `vibhati-digital-logo.png` — transparent logo suitable for README display.
-- `project-banner.png` — repository banner, ideally 1280 × 640 px.
-- `favicon.png` — square icon, ideally 512 × 512 px.
-
-The included `vibhati-digital-logo.svg` is a **temporary text-based placeholder**, not a replacement for the official brand logo. Replace it with the approved logo and update the image path in the root README if the filename changes.
+The banner and favicon use the supplied brand artwork and the navy, blue and
+orange palette shown in the website screenshots. To use the favicon on the
+website, configure `favicon.png` in the website's metadata or copy it to the
+framework's conventional metadata location. This repository is a project
+showcase, not the production website source.
 
 Do not use stock logos, third-party brand marks or images without permission.

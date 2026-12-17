@@ -1,323 +1,80 @@
-<<<<<<< HEAD
-# VIBHATI DIGITAL | Digital Services & Technology Platform
+# VIBHATI DIGITAL | Digital Services for People & Businesses
 
 <p align="center">
-  <img src="assets/vibhati-digital-logo.svg" alt="Vibhati Digital logo placeholder" width="180" />
-=======
-# VIBHATI DIGITAL | Digital Services, Web Development & Business Technology Platform
-
-<p align="center">
-  <img src="assets/vibhati-digital-logo.png" alt="Vibhati Digital Logo" width="170" />
->>>>>>> 0b76f96f217f9b94324d745fbb348f582a78764a
-</p>
-
-<h3 align="center">Building Digital Experiences. Empowering Businesses.</h3>
-
-<p align="center">
-<<<<<<< HEAD
-  A real-world digital services business and web platform based in Maharashtra, India.
+  <img src="assets/project-banner.png" alt="Vibhati Digital — One Platform, Many Solutions" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://vibhatidigital.com"><strong>Live Website</strong></a> ·
-  <a href="https://vijayshikhare.com"><strong>Developer Portfolio</strong></a> ·
-  <a href="https://github.com/vijayshikhare"><strong>GitHub Profile</strong></a>
+  <strong>Practical digital help, with a clear next step.</strong><br />
+  Local support in Maharashtra · Selected services available online across India
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-Real--World%20Business-orange" alt="Real-world business project" />
-  <img src="https://img.shields.io/badge/Next.js-16-black?logo=next.js" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-19-149eca?logo=react" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-Type--Safe-3178c6?logo=typescript" alt="TypeScript" />
-=======
-  A real-world digital services platform combining business solutions, modern web technologies, customer experiences and digital infrastructure.
-</p>
-
-<p align="center">
-  <a href="https://vibhatidigital.com"><strong>🌐 Live Website</strong></a> •
-  <a href="https://vijayshikhare.com"><strong>👨‍💻 Developer Portfolio</strong></a> •
-  <a href="https://github.com/vijayshikhare"><strong>💻 GitHub Profile</strong></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-Real--World%20Business-orange" alt="Real World Project" />
-  <img src="https://img.shields.io/badge/Framework-Next.js-black?logo=next.js" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Frontend-React-blue?logo=react" alt="React" />
-  <img src="https://img.shields.io/badge/Language-TypeScript-blue?logo=typescript" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Styling-Tailwind%20CSS-38B2AC?logo=tailwindcss" alt="Tailwind CSS" />
->>>>>>> 0b76f96f217f9b94324d745fbb348f582a78764a
-  <img src="https://img.shields.io/badge/Deployment-Vercel-black?logo=vercel" alt="Vercel" />
+  <a href="https://vibhatidigital.com/services"><strong>Browse Services</strong></a> ·
+  <a href="https://vibhatidigital.com/business-solutions"><strong>Business Solutions</strong></a> ·
+  <a href="https://wa.me/919422737898?text=Namaste!%20I%20want%20to%20discuss%20a%20digital%20solution."><strong>Talk on WhatsApp</strong></a>
 </p>
 
 ---
 
-## 📌 Overview
+VIBHATI DIGITAL brings everyday digital assistance and professional technology services together in one place. Visit the service counter in **Jawakheda Bk., Kannad, Maharashtra**, or ask whether your work can be handled remotely.
 
-**VIBHATI DIGITAL** is a digital services and technology business based in Maharashtra, India, focused on helping individuals, startups, local businesses and organizations establish and expand their digital presence.
+For businesses, we discuss your goals first, confirm the scope, and share a quotation before work begins.
 
-This project represents the development of its official business website and digital service platform, built to bring business information, service discovery, customer enquiries, service tracking and technology solutions together through a unified online experience.
+## Find the help you need
 
-Rather than being just a static business website, the platform combines a customer-facing interface with application functionality, backend integrations, administrative capabilities and production deployment infrastructure.
-
-The project was developed with a practical business objective: making digital services easier to discover, access and manage.
-
-🌐 **Live Platform:** https://vibhatidigital.com
-
-## 🎯 Vision & Purpose
-
-Many small businesses and local organizations need a professional digital presence but lack access to practical, affordable technology solutions.
-
-VIBHATI DIGITAL aims to bridge this gap by bringing digital services, website development, software solutions and online assistance under one business identity.
-
-The platform focuses on:
-
-- Establishing a professional digital presence.
-- Making services easier to discover.
-- Simplifying customer communication and enquiries.
-- Connecting businesses with website and software development solutions.
-- Improving the accessibility of digital services.
-- Creating a foundation for future digital products and business workflows.
-
-## ✨ Platform Features
-
-### 🌐 Business Website & Digital Presence
-- Modern business-focused website design.
-- Responsive layouts for desktop, tablet and mobile.
-- Structured service pages and business information.
-- Consistent brand identity and navigation.
-- Clear customer contact and enquiry pathways.
-
-### 💼 Digital Services & Solutions
-- Website design and development.
-- Custom web application development.
-- Business digitalization solutions.
-- Software development services.
-- Online assistance and documentation services.
-- Printing and digital support services.
-
-### 📩 Customer Enquiry & Communication
-- Customer enquiry and lead-generation workflows.
-- Contact and service communication pathways.
-- Server-side integrations for handling communication.
-- Email communication infrastructure.
-
-### 📋 Service Tracking & Business Workflows
-- Customer-facing service tracking functionality.
-- Dedicated service-related workflows.
-- Business-oriented information architecture.
-- Administrative capabilities for platform operations.
-
-### 🔍 Search Engine Optimization
-- Page-level metadata and search descriptions.
-- Structured website architecture.
-- XML sitemap configuration.
-- Robots.txt configuration.
-- Canonical URL strategy.
-- Search engine indexing considerations.
-- Search-friendly content and navigation.
-
-### ⚡ Performance & User Experience
-- Modern Next.js application architecture.
-- Responsive and mobile-first interface.
-- Component-based frontend development.
-- Performance-conscious page rendering and asset handling.
-- Focus on maintainability and usability.
-
-### 🔐 Backend & Infrastructure
-- Server-side application functionality.
-- Supabase integration for backend and database-related functionality.
-- Email infrastructure using Resend.
-- Production deployment through Vercel.
-- Custom domain configuration.
-- Environment-based application configuration.
-
-## 🛠️ Technology Stack
-
-The platform is built using a modern JavaScript and TypeScript ecosystem.
-
-| Category | Technology | Purpose |
-|---|---|---|
-| Framework | Next.js 16 | Full-stack web application |
-| Frontend | React 19 | Component-based UI |
-| Language | TypeScript | Type-safe development |
-| Styling | Tailwind CSS | Responsive interface styling |
-| Backend | Next.js Server Capabilities | Server-side application logic |
-| Database / Backend Services | Supabase | Backend and database integration |
-| Email | Resend | Transactional email infrastructure |
-| Hosting | Vercel | Production deployment |
-| Domain | Custom Domain | Official business website |
-| Version Control | Git & GitHub | Source and version management |
-
-## 🏗️ Application Architecture
-
-The platform follows a modern full-stack application approach.
-
-```text
-                    VIBHATI DIGITAL
-                           |
-                           |
-                  Customer-Facing Website
-                           |
-                 Next.js + React + TypeScript
-                           |
-              -----------------------------
-              |             |             |
-           UI / UX        SEO        Service Pages
-              |             |             |
-              -----------------------------
-                           |
-                   Server-Side Layer
-                           |
-              -----------------------------
-              |             |             |
-           APIs         Business       Validation
-                       Workflows
-              |             |             |
-              -----------------------------
-                           |
-                 External Integrations
-                           |
-              -----------------------------
-              |             |             |
-          Supabase        Resend       Vercel
-          Integration     Email       Hosting
-              |             |             |
-              -----------------------------
-                           |
-                    Live Production
-                  vibhatidigital.com
-```
-
-## 📸 Website Preview
-
-Explore the actual production platform.
-
-| Website Experience | Preview |
+| Service area | Examples |
 |---|---|
-| Homepage | `screenshots/homepage.png` |
-| Services | `screenshots/services.png` |
-| Mobile Experience | `screenshots/mobile-view.png` |
-| Service Tracking | `screenshots/service-tracking.png` |
+| **Government & citizen services** | Assistance with selected applications and documents |
+| **Online assistance** | Forms, education-related tasks, resumes and other digital work |
+| **Print, photo & documents** | Printing, scanning, photos and document support |
+| **Professional IT solutions** | Websites, web apps, custom software, automation and technical support |
 
-> Replace these paths with actual screenshots before publishing. Do not include private customer information or administrative data.
+Service eligibility, availability, charges and turnaround times vary. Check the relevant service page or contact us to confirm details before ordering or sharing documents.
 
-## 📊 Project Scope & Engineering Highlights
+**[Explore all services →](https://vibhatidigital.com/services)**
 
-This project demonstrates the development and deployment of a real-world business platform, covering multiple areas of modern web engineering.
+## Digital solutions for your business
 
-| Area | Implementation |
-|---|---|
-| Product Development | Business-focused platform |
-| Frontend Engineering | Next.js and React |
-| Type Safety | TypeScript |
-| UI Development | Tailwind CSS |
-| Application Logic | Server-side functionality |
-| Data Integration | Supabase |
-| Communication | Resend |
-| SEO Infrastructure | Metadata, sitemap, robots.txt and canonical URLs |
-| Deployment | Vercel |
-| Production Domain | vibhatidigital.com |
+Whether you are starting from scratch or improving an existing setup, we can discuss:
 
-The project brings together frontend development, application workflows, backend integrations, SEO configuration and deployment under a single business platform.
+- Business websites, landing pages and redesigns.
+- Web applications, portals and dashboards.
+- Custom software and workflow automation.
+- E-commerce and digital catalogues.
+- API, backend, database and third-party integrations.
+- Basic SEO, maintenance and technical support.
 
-## 🚀 Live Production Website
+Every project starts with your requirements. We’ll review what you need, confirm what is feasible, and provide a quote and proposed scope before you commit. Delivery can be organized around agreed milestones, with a clear handover.
 
-Explore the official VIBHATI DIGITAL platform:
+**[Explore business solutions →](https://vibhatidigital.com/business-solutions)** · **[Request a project discussion →](https://vibhatidigital.com/custom-services)**
 
-**https://vibhatidigital.com**
+## Local support, with online options
 
-The production website represents the actual business and its digital services.
+- **Visit us:** Jawakheda Bk., Kannad, serving nearby communities in Chhatrapati Sambhajinagar district, Maharashtra.
+- **Need help remotely?** Selected services are available online across India; requirements depend on the service.
+- **Unsure where to start?** Message us with a short description. We’ll help identify the right service and next step.
 
-## 🏢 About VIBHATI DIGITAL
+## About the business
 
-VIBHATI DIGITAL is a digital services and technology business based in Jawakheda Bk, Kannad, Chhatrapati Sambhajinagar, Maharashtra, India.
+VIBHATI DIGITAL is a digital services and technology business based in **Kannad, Maharashtra, India**. The technology practice is led by **Vijay Shikhare**, full-stack developer and founder.
 
-Its services span digital assistance, online services, website development, custom software and business technology solutions.
+- **Website:** [vibhatidigital.com](https://vibhatidigital.com)
+- **Project enquiries:** [Request a discussion](https://vibhatidigital.com/custom-services)
+- **WhatsApp:** [Start a conversation](https://wa.me/919422737898?text=Namaste!%20I%20want%20to%20discuss%20a%20digital%20solution.)
+- **Email:** [vijayshikhareteam@gmail.com](mailto:vijayshikhareteam@gmail.com)
+- **Developer portfolio:** [vijayshikhare.com](https://vijayshikhare.com)
+- **LinkedIn:** [Vijay Shikhare](https://www.linkedin.com/in/vijay-shikhare/)
 
-**Business Website:** https://vibhatidigital.com
+## Project overview
 
-**Business Location:** Maharashtra, India
+This repository is a **public showcase and documentation** for the VIBHATI DIGITAL platform; it is not the production application's source-code repository. The production platform uses **Next.js, React and TypeScript**, with services including **Supabase, Resend and Vercel**.
 
-## 👨‍💻 Developer & Project Creator
-
-This platform was designed and developed by **Vijay Shikhare**, Full Stack Developer and Founder of VIBHATI DIGITAL.
-
-I work on building modern websites, full-stack applications, business platforms and custom software solutions.
-
-My development approach focuses on:
-
-- Practical business requirements.
-- Clean and maintainable application architecture.
-- Responsive and accessible interfaces.
-- Reliable backend integrations.
-- Search-friendly website architecture.
-- Performance and user experience.
-- Real-world deployment and delivery.
-
-### Connect with the Developer
-
-| Platform | Link |
-|---|---|
-| Portfolio | https://vijayshikhare.com |
-| GitHub | https://github.com/vijayshikhare |
-| LinkedIn | https://www.linkedin.com/in/vijay-shikhare/ |
-| Business Website | https://vibhatidigital.com |
-| Email | vijayshikhareteam@gmail.com |
-
-## 🤝 Website & Software Development Enquiries
-
-Looking to take your business online?
-
-VIBHATI DIGITAL offers development solutions for:
-
-- Small businesses and local shops.
-- Coaching classes and educational institutions.
-- Startups and entrepreneurs.
-- Restaurants and service providers.
-- Business owners looking for digital transformation.
-- Organizations requiring custom web solutions.
-
-**Services available:**
-
-- Business Website Development
-- Professional Portfolio Websites
-- E-commerce Website Development
-- Custom Web Applications
-- Business Management Software
-- Website Redesign & Optimization
-- Technical Consultation
-
-Interested in discussing a project?
-
-🌐 Website: https://vibhatidigital.com
-
-📧 Email: vijayshikhareteam@gmail.com
-
-## 🔒 Repository & Source Code Notice
-
-This repository serves as the public project showcase and documentation for VIBHATI DIGITAL.
-
-The production application and its private implementation may be maintained separately. This public repository does not necessarily contain the complete production source code, database configuration, credentials or internal business infrastructure.
-
-For business enquiries, feature discussions or development collaboration, please use the official contact channels.
-
-## ⭐ Support & Connect
-
-If you find this project interesting, explore the live platform and connect with the developer.
-
-- Visit the official website.
-- Explore other development projects.
-- Connect on LinkedIn.
-- Share the project with business owners who may benefit from digital solutions.
+Brand assets, including the project banner and favicon, are in [`assets/`](assets/).
 
 ---
 
 <p align="center">
-  <strong>VIBHATI DIGITAL</strong>
-  <br/>
-  Building Digital Experiences. Empowering Businesses.
-  <br/><br/>
-  Designed & Developed by <a href="https://vijayshikhare.com">Vijay Shikhare</a>
-  <br/>
-  Maharashtra, India
+  <strong>Have a requirement in mind?</strong><br />
+  <a href="https://vibhatidigital.com/custom-services">Tell us what you need — we’ll discuss the scope and next steps.</a>
 </p>
