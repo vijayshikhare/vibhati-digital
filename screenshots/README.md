@@ -1,6 +1,8 @@
 # Screenshots
 
-Add genuine screenshots captured from the current production website.
+The root `README.md` uses all four screenshots to show the live customer
+experience on desktop and mobile, including services and application tracking.
+Keep these screenshots current with the production site.
 
 Recommended filenames:
 
@@ -16,6 +18,7 @@ Before committing screenshots:
 3. Hide browser tabs or personal notifications if appropriate.
 4. Remove or blur customer names, phone numbers, email addresses, tracking IDs and other personal information.
 5. Do not include private admin panels, credentials, API responses or internal business data.
-6. Update the screenshot links and table in the root `README.md` if filenames change.
+6. Update the screenshot links in the root `README.md` if filenames change.
 
-No website screenshots are fabricated or included in this starter pack. This avoids presenting illustrative images as actual product functionality.
+Review screenshots before publishing so browser or device controls, example
+identifiers and customer information are not exposed.
